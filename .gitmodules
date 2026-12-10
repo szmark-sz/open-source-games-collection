@@ -1,0 +1,96 @@
+[submodule "01-strategy-rts/OpenRA"]
+	path = 01-strategy-rts/OpenRA
+	url = https://github.com/OpenRA/OpenRA.git
+[submodule "01-strategy-rts/wesnoth"]
+	path = 01-strategy-rts/wesnoth
+	url = https://github.com/wesnoth/wesnoth.git
+[submodule "01-strategy-rts/freeciv"]
+	path = 01-strategy-rts/freeciv
+	url = https://github.com/freeciv/freeciv.git
+[submodule "01-strategy-rts/OpenDUNE"]
+	path = 01-strategy-rts/OpenDUNE
+	url = https://github.com/OpenDUNE/OpenDUNE.git
+[submodule "01-strategy-rts/OpenXcom"]
+	path = 01-strategy-rts/OpenXcom
+	url = https://github.com/OpenXcom/OpenXcom.git
+[submodule "02-fps-action/ioq3"]
+	path = 02-fps-action/ioq3
+	url = https://github.com/ioquake/ioq3.git
+[submodule "02-fps-action/gzdoom"]
+	path = 02-fps-action/gzdoom
+	url = https://github.com/ZDoom/gzdoom.git
+[submodule "02-fps-action/chocolate-doom"]
+	path = 02-fps-action/chocolate-doom
+	url = https://github.com/chocolate-doom/chocolate-doom.git
+[submodule "02-fps-action/dhewm3"]
+	path = 02-fps-action/dhewm3
+	url = https://github.com/dhewm/dhewm3.git
+[submodule "02-fps-action/teeworlds"]
+	path = 02-fps-action/teeworlds
+	url = https://github.com/teeworlds/teeworlds.git
+[submodule "02-fps-action/opentyrian"]
+	path = 02-fps-action/opentyrian
+	url = https://github.com/opentyrian/opentyrian.git
+[submodule "03-rpg-roguelike/Cataclysm-DDA"]
+	path = 03-rpg-roguelike/Cataclysm-DDA
+	url = https://github.com/CleverRaven/Cataclysm-DDA.git
+[submodule "03-rpg-roguelike/luanti"]
+	path = 03-rpg-roguelike/luanti
+	url = https://github.com/luanti-org/luanti.git
+[submodule "03-rpg-roguelike/veloren"]
+	path = 03-rpg-roguelike/veloren
+	url = https://github.com/veloren/veloren.git
+[submodule "03-rpg-roguelike/endless-sky"]
+	path = 03-rpg-roguelike/endless-sky
+	url = https://github.com/endless-sky/endless-sky.git
+[submodule "03-rpg-roguelike/openmw"]
+	path = 03-rpg-roguelike/openmw
+	url = https://github.com/OpenMW/openmw.git
+[submodule "03-rpg-roguelike/shattered-pixel-dungeon"]
+	path = 03-rpg-roguelike/shattered-pixel-dungeon
+	url = https://github.com/00-Evan/shattered-pixel-dungeon.git
+[submodule "03-rpg-roguelike/crawl"]
+	path = 03-rpg-roguelike/crawl
+	url = https://github.com/crawl/crawl.git
+[submodule "03-rpg-roguelike/NetHack"]
+	path = 03-rpg-roguelike/NetHack
+	url = https://github.com/NetHack/NetHack.git
+[submodule "03-rpg-roguelike/Thrive"]
+	path = 03-rpg-roguelike/Thrive
+	url = https://github.com/Revolutionary-Games/Thrive.git
+[submodule "04-simulation/Mindustry"]
+	path = 04-simulation/Mindustry
+	url = https://github.com/Anuken/Mindustry.git
+[submodule "04-simulation/OpenRCT2"]
+	path = 04-simulation/OpenRCT2
+	url = https://github.com/OpenRCT2/OpenRCT2.git
+[submodule "04-simulation/OpenTTD"]
+	path = 04-simulation/OpenTTD
+	url = https://github.com/OpenTTD/OpenTTD.git
+[submodule "04-simulation/CorsixTH"]
+	path = 04-simulation/CorsixTH
+	url = https://github.com/CorsixTH/CorsixTH.git
+[submodule "04-simulation/OpenLoco"]
+	path = 04-simulation/OpenLoco
+	url = https://github.com/OpenLoco/OpenLoco.git
+[submodule "05-racing-music-casual/stk-code"]
+	path = 05-racing-music-casual/stk-code
+	url = https://github.com/supertuxkart/stk-code.git
+[submodule "05-racing-music-casual/stepmania"]
+	path = 05-racing-music-casual/stepmania
+	url = https://github.com/stepmania/stepmania.git
+[submodule "05-racing-music-casual/osu"]
+	path = 05-racing-music-casual/osu
+	url = https://github.com/ppy/osu.git
+[submodule "05-racing-music-casual/hw"]
+	path = 05-racing-music-casual/hw
+	url = https://github.com/hedgewars/hw.git
+[submodule "06-chess-puzzle/lila"]
+	path = 06-chess-puzzle/lila
+	url = https://github.com/lichess-org/lila.git
+[submodule "06-chess-puzzle/Stockfish"]
+	path = 06-chess-puzzle/Stockfish
+	url = https://github.com/official-stockfish/Stockfish.git
+[submodule "06-chess-puzzle/2048"]
+	path = 06-chess-puzzle/2048
+	url = https://github.com/gabrielecirulli/2048.git
