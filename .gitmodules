@@ -94,3 +94,102 @@
 [submodule "06-chess-puzzle/2048"]
 	path = 06-chess-puzzle/2048
 	url = https://github.com/gabrielecirulli/2048.git
+[submodule "01-strategy-rts/openage"]
+	path = 01-strategy-rts/openage
+	url = https://github.com/SFTtech/openage.git
+[submodule "01-strategy-rts/warzone2100"]
+	path = 01-strategy-rts/warzone2100
+	url = https://github.com/Warzone2100/warzone2100.git
+[submodule "01-strategy-rts/widelands"]
+	path = 01-strategy-rts/widelands
+	url = https://github.com/widelands/widelands.git
+[submodule "01-strategy-rts/triplea"]
+	path = 01-strategy-rts/triplea
+	url = https://github.com/triplea-game/triplea.git
+[submodule "01-strategy-rts/freeorion"]
+	path = 01-strategy-rts/freeorion
+	url = https://github.com/freeorion/freeorion.git
+[submodule "01-strategy-rts/freecol"]
+	path = 01-strategy-rts/freecol
+	url = https://github.com/FreeCol/freecol.git
+[submodule "02-fps-action/OpenJK"]
+	path = 02-fps-action/OpenJK
+	url = https://github.com/JACoders/OpenJK.git
+[submodule "02-fps-action/vkQuake"]
+	path = 02-fps-action/vkQuake
+	url = https://github.com/Novum/vkQuake.git
+[submodule "02-fps-action/Unvanquished"]
+	path = 02-fps-action/Unvanquished
+	url = https://github.com/Unvanquished/Unvanquished.git
+[submodule "02-fps-action/crispy-doom"]
+	path = 02-fps-action/crispy-doom
+	url = https://github.com/fabiangreffrath/crispy-doom.git
+[submodule "02-fps-action/iortcw"]
+	path = 02-fps-action/iortcw
+	url = https://github.com/iortcw/iortcw.git
+[submodule "02-fps-action/etlegacy"]
+	path = 02-fps-action/etlegacy
+	url = https://github.com/etlegacy/etlegacy.git
+[submodule "02-fps-action/dxx-rebirth"]
+	path = 02-fps-action/dxx-rebirth
+	url = https://github.com/dxx-rebirth/dxx-rebirth.git
+[submodule "03-rpg-roguelike/OpenDiablo2"]
+	path = 03-rpg-roguelike/OpenDiablo2
+	url = https://github.com/OpenDiablo2/OpenDiablo2.git
+[submodule "03-rpg-roguelike/DevilutionX"]
+	path = 03-rpg-roguelike/DevilutionX
+	url = https://github.com/diasurgical/DevilutionX.git
+[submodule "03-rpg-roguelike/pixel-dungeon"]
+	path = 03-rpg-roguelike/pixel-dungeon
+	url = https://github.com/watabou/pixel-dungeon.git
+[submodule "03-rpg-roguelike/daggerfall-unity"]
+	path = 03-rpg-roguelike/daggerfall-unity
+	url = https://github.com/Interkarma/daggerfall-unity.git
+[submodule "03-rpg-roguelike/pioneer"]
+	path = 03-rpg-roguelike/pioneer
+	url = https://github.com/pioneerspacesim/pioneer.git
+[submodule "03-rpg-roguelike/hyperrogue"]
+	path = 03-rpg-roguelike/hyperrogue
+	url = https://github.com/zenorogue/hyperrogue.git
+[submodule "04-simulation/unknown-horizons"]
+	path = 04-simulation/unknown-horizons
+	url = https://github.com/unknown-horizons/unknown-horizons.git
+[submodule "04-simulation/micropolis"]
+	path = 04-simulation/micropolis
+	url = https://github.com/SimHacker/micropolis.git
+[submodule "04-simulation/lincity-ng"]
+	path = 04-simulation/lincity-ng
+	url = https://github.com/lincity-ng/lincity-ng.git
+[submodule "05-racing-music-casual/USDX"]
+	path = 05-racing-music-casual/USDX
+	url = https://github.com/UltraStar-Deluxe/USDX.git
+[submodule "05-racing-music-casual/rigs-of-rods"]
+	path = 05-racing-music-casual/rigs-of-rods
+	url = https://github.com/RigsOfRods/rigs-of-rods.git
+[submodule "05-racing-music-casual/YARG"]
+	path = 05-racing-music-casual/YARG
+	url = https://github.com/YARC-Official/YARG.git
+[submodule "06-chess-puzzle/lc0"]
+	path = 06-chess-puzzle/lc0
+	url = https://github.com/LeelaChessZero/lc0.git
+[submodule "06-chess-puzzle/hextris"]
+	path = 06-chess-puzzle/hextris
+	url = https://github.com/Hextris/hextris.git
+[submodule "06-chess-puzzle/pokerth"]
+	path = 06-chess-puzzle/pokerth
+	url = https://github.com/pokerth/pokerth.git
+[submodule "07-platformer-adventure/OpenLara"]
+	path = 07-platformer-adventure/OpenLara
+	url = https://github.com/XProger/OpenLara.git
+[submodule "07-platformer-adventure/supertux"]
+	path = 07-platformer-adventure/supertux
+	url = https://github.com/SuperTux/supertux.git
+[submodule "07-platformer-adventure/doukutsu-rs"]
+	path = 07-platformer-adventure/doukutsu-rs
+	url = https://github.com/doukutsu-rs/doukutsu-rs.git
+[submodule "07-platformer-adventure/SDLPoP"]
+	path = 07-platformer-adventure/SDLPoP
+	url = https://github.com/NagyD/SDLPoP.git
+[submodule "07-platformer-adventure/mari0"]
+	path = 07-platformer-adventure/mari0
+	url = https://github.com/Stabyourself/mari0.git
