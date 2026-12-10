@@ -1,11 +1,11 @@
 # Open Source Games Collection · 开源游戏合集
 
-精选 66 款 GitHub 上的经典开源游戏与工具，按类型分类整理。每个项目以 **git 子模块（submodule）** 的形式挂在本仓库中，指向其官方上游仓库——本仓库只保存目录结构和索引，源码始终归各原项目所有，并可随时同步上游最新版本。
+精选 65 款 GitHub 上的经典开源游戏，按类型分类整理。每个项目以 **git 子模块（submodule）** 的形式挂在本仓库中，指向其官方上游仓库——本仓库只保存目录结构和索引，源码始终归各原项目所有，并可随时同步上游最新版本。
 
 ## 如何获取全部游戏源码
 
 ```bash
-# 一次性拉取本仓库 + 全部 66 个项目
+# 一次性拉取本仓库 + 全部 65 款游戏
 git clone --recurse-submodules https://github.com/szmark-sz/open-source-games-collection.git
 
 # 已经 clone 了本仓库、想补拉子模块
@@ -29,7 +29,6 @@ git submodule update --remote
 | [竞速、音游与休闲](#05-竞速音游与休闲-racing--music--casual) | 7 | 赛车、节奏与派对游戏 |
 | [棋类与益智](#06-棋类与益智-chess--puzzle) | 6 | 棋类平台、引擎与益智小游戏 |
 | [平台与冒险](#07-平台与冒险-platformer--adventure) | 5 | 横版跳跃与动作冒险 |
-| [游戏工具](#08-游戏工具-game-tools) | 1 | 解包、逆向等开发工具 |
 
 星标数为 2026-12-10 的数据快照。
 
@@ -135,11 +134,6 @@ git submodule update --remote
 | [SDLPoP](https://github.com/NagyD/SDLPoP) | ★1,331 | C | 《波斯王子》初代的开源移植 |
 | [Mari0](https://github.com/Stabyourself/mari0) | ★789 | Lua | 马里奥 + 传送门枪的创意混搭平台游戏 |
 
-## 08 游戏工具 Game Tools
-
-| 工具 | 星标 | 语言 | 介绍 |
-| --- | --- | --- | --- |
-| [CNGALTools](https://github.com/YeLikesss/CNGALTools) | ★311 | C++ | 国产 Galgame 逆向工程工具套件，30 多个引擎/制作组的封包解包与资源提取工具 |
 
 ---
 

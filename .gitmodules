@@ -193,6 +193,3 @@
 [submodule "07-platformer-adventure/mari0"]
 	path = 07-platformer-adventure/mari0
 	url = https://github.com/Stabyourself/mari0.git
-[submodule "08-game-tools/CNGALTools"]
-	path = 08-game-tools/CNGALTools
-	url = https://github.com/YeLikesss/CNGALTools.git
